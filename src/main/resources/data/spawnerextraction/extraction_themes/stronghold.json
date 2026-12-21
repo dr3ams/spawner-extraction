@@ -1,0 +1,43 @@
+{
+  "color": "dark_green",
+  "particle": "minecraft:ash",
+  "weight": 10,
+  "mobs": [
+    "minecraft:silverfish"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:mossy_stone_bricks",
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "minecraft:book",
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:ender_pearl",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:ender_eye",
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:end_crystal",
+        "min": 2,
+        "max": 2
+      }
+    ]
+  }
+}

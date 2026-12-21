@@ -1,0 +1,39 @@
+{
+  "color": "dark_purple",
+  "particle": "minecraft:dragon_breath",
+  "weight": 10,
+  "mobs": [
+    "minecraft:enderman",
+    "minecraft:vex",
+    "minecraft:warden"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:sculk",
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "minecraft:ender_pearl",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "uncommon": [
+      "minecraft:echo_shard"
+    ],
+    "rare": [
+      {
+        "item": "minecraft:sculk_shrieker",
+        "scales": false
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:ender_chest",
+        "scales": false
+      }
+    ]
+  }
+}

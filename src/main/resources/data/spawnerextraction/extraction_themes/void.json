@@ -1,0 +1,40 @@
+{
+  "color": "black",
+  "particle": "minecraft:reverse_portal",
+  "weight": 10,
+  "mobs": [
+    "minecraft:shulker",
+    "minecraft:enderman",
+    "minecraft:endermite"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:chorus_fruit",
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "minecraft:end_stone",
+        "min": 4,
+        "max": 8
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:ender_pearl",
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "rare": [
+      "minecraft:shulker_shell"
+    ],
+    "epic": [
+      {
+        "item": "minecraft:elytra",
+        "scales": false
+      }
+    ]
+  }
+}

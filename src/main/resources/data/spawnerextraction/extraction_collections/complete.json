@@ -1,0 +1,14 @@
+{
+  "count": 30,
+  "xp": 2000,
+  "rewards": [
+    {
+      "tome": "forgotten",
+      "count": 3
+    },
+    {
+      "item": "minecraft:nether_star",
+      "count": 1
+    }
+  ]
+}

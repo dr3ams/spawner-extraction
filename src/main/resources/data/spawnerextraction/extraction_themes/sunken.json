@@ -1,0 +1,43 @@
+{
+  "color": "blue",
+  "particle": "minecraft:bubble_pop",
+  "weight": 10,
+  "mobs": [
+    "minecraft:drowned",
+    "minecraft:guardian"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:kelp",
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "minecraft:prismarine_shard",
+        "min": 2,
+        "max": 5
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:prismarine_crystals",
+        "min": 3,
+        "max": 6
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:nautilus_shell",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:heart_of_the_sea",
+        "scales": false
+      }
+    ]
+  }
+}

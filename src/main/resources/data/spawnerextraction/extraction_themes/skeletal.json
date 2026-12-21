@@ -1,0 +1,43 @@
+{
+  "color": "white",
+  "particle": "minecraft:white_ash",
+  "weight": 10,
+  "mobs": [
+    "minecraft:skeleton",
+    "minecraft:stray",
+    "minecraft:wither_skeleton"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:bone",
+        "min": 3,
+        "max": 7
+      },
+      {
+        "item": "minecraft:arrow",
+        "min": 6,
+        "max": 14
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:bone_block",
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:skeleton_skull",
+        "scales": false
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:wither_skeleton_skull",
+        "scales": false
+      }
+    ]
+  }
+}

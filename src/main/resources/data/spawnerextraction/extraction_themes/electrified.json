@@ -1,0 +1,44 @@
+{
+  "color": "yellow",
+  "particle": "minecraft:electric_spark",
+  "weight": 10,
+  "mobs": [
+    "minecraft:creeper",
+    "minecraft:guardian"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:copper_ingot",
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:redstone",
+        "min": 3,
+        "max": 7
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:lightning_rod",
+        "min": 1,
+        "max": 2
+      },
+      "minecraft:redstone_block"
+    ],
+    "rare": [
+      {
+        "item": "minecraft:amethyst_shard",
+        "min": 4,
+        "max": 8
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:creeper_head",
+        "scales": false
+      }
+    ]
+  }
+}

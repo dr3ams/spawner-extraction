@@ -1,0 +1,38 @@
+{
+  "color": "aqua",
+  "particle": "minecraft:end_rod",
+  "weight": 10,
+  "mobs": [
+    "minecraft:phantom"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:glowstone_dust",
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "minecraft:phantom_membrane",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:ender_pearl",
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "rare": [
+      "minecraft:end_crystal"
+    ],
+    "epic": [
+      {
+        "item": "minecraft:shulker_shell",
+        "scales": false
+      }
+    ]
+  }
+}

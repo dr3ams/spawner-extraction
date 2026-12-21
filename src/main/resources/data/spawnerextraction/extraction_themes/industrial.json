@@ -1,0 +1,39 @@
+{
+  "color": "gray",
+  "particle": "minecraft:smoke",
+  "weight": 10,
+  "mobs": [
+    "minecraft:iron_golem",
+    "minecraft:vindicator"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:coal",
+        "min": 3,
+        "max": 7
+      },
+      {
+        "item": "minecraft:iron_nugget",
+        "min": 4,
+        "max": 10
+      }
+    ],
+    "uncommon": [
+      "minecraft:hopper",
+      "minecraft:redstone_block"
+    ],
+    "rare": [
+      {
+        "item": "minecraft:anvil",
+        "scales": false
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:diamond_block",
+        "scales": false
+      }
+    ]
+  }
+}

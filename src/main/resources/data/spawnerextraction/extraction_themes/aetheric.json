@@ -1,0 +1,44 @@
+{
+  "color": "light_purple",
+  "particle": "minecraft:cloud",
+  "weight": 10,
+  "mobs": [
+    "minecraft:allay",
+    "minecraft:ghast",
+    "minecraft:phantom"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:feather",
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "minecraft:white_wool",
+        "min": 2,
+        "max": 5
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:phantom_membrane",
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:ghast_tear",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:elytra",
+        "scales": false
+      }
+    ]
+  }
+}

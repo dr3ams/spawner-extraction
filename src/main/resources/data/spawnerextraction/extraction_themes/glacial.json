@@ -1,0 +1,45 @@
+{
+  "color": "white",
+  "particle": "minecraft:snowflake",
+  "weight": 10,
+  "mobs": [
+    "minecraft:stray",
+    "minecraft:snow_golem",
+    "minecraft:polar_bear"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:snow_block",
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "minecraft:ice",
+        "min": 3,
+        "max": 6
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:packed_ice",
+        "min": 3,
+        "max": 6
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:blue_ice",
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:diamond",
+        "min": 2,
+        "max": 3
+      }
+    ]
+  }
+}

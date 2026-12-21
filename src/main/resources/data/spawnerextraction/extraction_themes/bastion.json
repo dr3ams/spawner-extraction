@@ -1,0 +1,43 @@
+{
+  "color": "dark_red",
+  "particle": "minecraft:flame",
+  "weight": 10,
+  "mobs": [
+    "minecraft:piglin_brute",
+    "minecraft:piglin",
+    "minecraft:hoglin"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:blackstone",
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "minecraft:gilded_blackstone",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:gold_ingot",
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:ancient_debris",
+        "scales": false
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:netherite_upgrade_smithing_template",
+        "scales": false
+      }
+    ]
+  }
+}

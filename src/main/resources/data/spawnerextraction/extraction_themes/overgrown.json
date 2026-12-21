@@ -1,0 +1,49 @@
+{
+  "color": "green",
+  "particle": "minecraft:happy_villager",
+  "weight": 10,
+  "mobs": [
+    "minecraft:zombie_villager",
+    "minecraft:creeper",
+    "minecraft:slime"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:moss_block",
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:vine",
+        "min": 2,
+        "max": 5
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:glow_berries",
+        "min": 3,
+        "max": 6
+      },
+      {
+        "item": "minecraft:honeycomb",
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:golden_carrot",
+        "min": 3,
+        "max": 6
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:enchanted_golden_apple",
+        "scales": false
+      }
+    ]
+  }
+}

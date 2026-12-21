@@ -1,0 +1,46 @@
+{
+  "color": "red",
+  "particle": "minecraft:crit",
+  "weight": 10,
+  "mobs": [
+    "minecraft:zombie",
+    "minecraft:pillager",
+    "minecraft:vindicator",
+    "minecraft:husk"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:iron_nugget",
+        "min": 4,
+        "max": 10
+      },
+      {
+        "item": "minecraft:arrow",
+        "min": 6,
+        "max": 14
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:iron_ingot",
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:shield",
+        "scales": false
+      },
+      "minecraft:golden_apple"
+    ],
+    "epic": [
+      {
+        "item": "minecraft:diamond",
+        "min": 2,
+        "max": 3
+      }
+    ]
+  }
+}

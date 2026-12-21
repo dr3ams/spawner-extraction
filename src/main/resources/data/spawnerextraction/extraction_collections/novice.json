@@ -1,0 +1,14 @@
+{
+  "count": 10,
+  "xp": 300,
+  "rewards": [
+    {
+      "item": "spawnerextraction:blessed_incense",
+      "count": 8
+    },
+    {
+      "item": "minecraft:golden_apple",
+      "count": 2
+    }
+  ]
+}

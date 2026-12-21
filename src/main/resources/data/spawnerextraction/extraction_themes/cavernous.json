@@ -1,0 +1,46 @@
+{
+  "color": "dark_gray",
+  "particle": "minecraft:ash",
+  "weight": 10,
+  "mobs": [
+    "minecraft:cave_spider",
+    "minecraft:silverfish",
+    "minecraft:bat"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:pointed_dripstone",
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:raw_iron",
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:raw_gold",
+        "min": 2,
+        "max": 4
+      },
+      {
+        "item": "minecraft:lapis_lazuli",
+        "min": 4,
+        "max": 8
+      }
+    ],
+    "rare": [
+      "minecraft:raw_iron_block"
+    ],
+    "epic": [
+      {
+        "item": "minecraft:diamond",
+        "min": 2,
+        "max": 4
+      }
+    ]
+  }
+}

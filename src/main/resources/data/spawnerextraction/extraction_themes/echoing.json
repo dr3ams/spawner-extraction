@@ -1,0 +1,40 @@
+{
+  "color": "dark_aqua",
+  "particle": "minecraft:sculk_charge_pop",
+  "weight": 10,
+  "mobs": [
+    "minecraft:warden",
+    "minecraft:bat"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:sculk",
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:sculk_vein",
+        "min": 3,
+        "max": 6
+      }
+    ],
+    "uncommon": [
+      "minecraft:sculk_sensor"
+    ],
+    "rare": [
+      "minecraft:sculk_catalyst",
+      {
+        "item": "minecraft:echo_shard",
+        "min": 2,
+        "max": 3
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:recovery_compass",
+        "scales": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Harvest",
+  "message": "Dry husks and seeds pour out between the pages.",
+  "color": "#E0A030",
+  "particle": "minecraft:composter",
+  "weight": 10,
+  "mobs": ["minecraft:zombie_villager", "#minecraft:raiders"],
+  "loot": {
+    "common": [
+      {"item": "minecraft:wheat", "min": 4, "max": 8, "weight": 20},
+      {"item": "minecraft:bone_meal", "min": 2, "max": 6},
+      "minecraft:pumpkin"
+    ],
+    "uncommon": [{"item": "minecraft:golden_carrot", "min": 2, "max": 4}],
+    "rare": [{"item": "minecraft:golden_apple", "min": 1, "max": 2}],
+    "epic": [{"item": "minecraft:enchanted_golden_apple", "scales": false}]
+  }
+}

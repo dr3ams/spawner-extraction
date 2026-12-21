@@ -1,0 +1,43 @@
+{
+  "color": "dark_purple",
+  "particle": "minecraft:dragon_breath",
+  "weight": 10,
+  "mobs": [
+    "minecraft:ender_dragon",
+    "minecraft:enderman"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:obsidian",
+        "min": 1,
+        "max": 3
+      },
+      {
+        "item": "minecraft:end_stone",
+        "min": 4,
+        "max": 8
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:dragon_breath",
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:end_crystal",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:dragon_head",
+        "scales": false
+      }
+    ]
+  }
+}

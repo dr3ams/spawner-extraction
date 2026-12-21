@@ -1,0 +1,18 @@
+{
+  "count": 20,
+  "xp": 800,
+  "rewards": [
+    {
+      "item": "spawnerextraction:blessed_incense",
+      "count": 16
+    },
+    {
+      "item": "minecraft:echo_shard",
+      "count": 4
+    },
+    {
+      "item": "minecraft:diamond",
+      "count": 4
+    }
+  ]
+}

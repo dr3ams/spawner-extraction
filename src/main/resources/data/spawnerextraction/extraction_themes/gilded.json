@@ -1,0 +1,43 @@
+{
+  "color": "gold",
+  "particle": "minecraft:wax_off",
+  "weight": 10,
+  "mobs": [
+    "minecraft:piglin",
+    "minecraft:zombified_piglin"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:gold_nugget",
+        "min": 4,
+        "max": 10
+      },
+      {
+        "item": "minecraft:raw_gold",
+        "min": 1,
+        "max": 3
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:gold_ingot",
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:golden_apple",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:enchanted_golden_apple",
+        "scales": false
+      }
+    ]
+  }
+}

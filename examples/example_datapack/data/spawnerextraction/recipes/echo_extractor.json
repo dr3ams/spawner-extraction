@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" GA", "GLG", "CG "],
+  "key": {
+    "G": {"item": "minecraft:gold_block"},
+    "A": {"item": "minecraft:echo_shard"},
+    "L": {"item": "minecraft:soul_lantern"},
+    "C": {"item": "minecraft:copper_ingot"}
+  },
+  "result": {"item": "spawnerextraction:echo_extractor"}
+}

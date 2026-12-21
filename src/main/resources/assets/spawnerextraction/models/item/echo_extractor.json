@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "spawnerextraction:item/echo_extractor"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "spawnerextraction:charge": 0.005
+      },
+      "model": "spawnerextraction:item/echo_extractor_charging_0"
+    },
+    {
+      "predicate": {
+        "spawnerextraction:charge": 0.5
+      },
+      "model": "spawnerextraction:item/echo_extractor_charging_1"
+    }
+  ]
+}

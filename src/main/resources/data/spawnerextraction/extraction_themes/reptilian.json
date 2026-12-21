@@ -1,0 +1,43 @@
+{
+  "color": "dark_green",
+  "particle": "minecraft:item_slime",
+  "weight": 10,
+  "mobs": [
+    "minecraft:turtle",
+    "minecraft:slime"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:slime_ball",
+        "min": 2,
+        "max": 5
+      },
+      {
+        "item": "minecraft:leather",
+        "min": 2,
+        "max": 4
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:scute",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "rare": [
+      {
+        "item": "minecraft:turtle_egg",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "epic": [
+      {
+        "item": "minecraft:trident",
+        "scales": false
+      }
+    ]
+  }
+}

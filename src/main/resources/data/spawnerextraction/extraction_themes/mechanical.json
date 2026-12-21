@@ -1,0 +1,45 @@
+{
+  "color": "gray",
+  "particle": "minecraft:wax_on",
+  "weight": 10,
+  "mobs": [
+    "minecraft:iron_golem",
+    "minecraft:ravager"
+  ],
+  "loot": {
+    "common": [
+      {
+        "item": "minecraft:iron_nugget",
+        "min": 4,
+        "max": 10
+      },
+      {
+        "item": "minecraft:redstone",
+        "min": 3,
+        "max": 7
+      }
+    ],
+    "uncommon": [
+      {
+        "item": "minecraft:copper_ingot",
+        "min": 4,
+        "max": 8
+      },
+      {
+        "item": "minecraft:piston",
+        "min": 1,
+        "max": 2
+      }
+    ],
+    "rare": [
+      "minecraft:iron_block"
+    ],
+    "epic": [
+      {
+        "item": "minecraft:diamond",
+        "min": 2,
+        "max": 3
+      }
+    ]
+  }
+}

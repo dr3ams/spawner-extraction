@@ -1,0 +1,8 @@
+{
+  "count": 5,
+  "xp": 100,
+  "rewards": [
+    {"item": "spawnerextraction:blessed_incense", "count": 4},
+    {"tome": "examplepack:harvest", "count": 1}
+  ]
+}
