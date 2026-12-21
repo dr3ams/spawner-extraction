@@ -1,0 +1,19 @@
+---
+name: Bug report
+about: Something does not work as it should
+labels: bug
+---
+
+**What happened, and what did you expect?**
+
+**Steps to reproduce**
+1.
+
+**Versions**
+- Spawner Extraction:
+- Forge:
+- Singleplayer or dedicated server:
+- Modpack, if any:
+
+**Log**
+Attach `logs/latest.log`, or the crash report. For loot or theme problems, also paste the output of `/extraction debug`.
